@@ -1,4 +1,20 @@
-# Excel2PPT Add-in 1.0.2
+# Excel2PPT Add-in 1.0.3
+
+Fix release for **PPT Setup**.
+
+- No more green error triangles on empty rows, on Fixed text values such as "Q3 2026" or "2026", or on cell references such as 'Report'!D5 in Source. Setup tables made with 1.0.2 are repaired when you click Setup, Refresh sources, Add selection, Add row or Export.
+- With a filter on the setup table, **Add selection**, **Add row** and **Demo sheet** now write every value into the right column. The filter is cleared so the new row is visible, and hidden empty rows are skipped.
+- **Add selection** no longer captures cells on PPT Setup itself, and explains chart sheets: move the chart onto a worksheet first. Adding the same cells again reuses their source instead of creating a "(2)" entry.
+- A hidden PPT Setup sheet is shown again by Setup, Add selection and Add row.
+- Rows with a note in your own extra column are no longer treated as empty, and your extra columns no longer get the Export dropdown.
+- Charts and shapes keep working after you rename their sheet. **Refresh sources** updates the Source names and removes the old ones.
+- **Text from cell** exports the displayed value even when the column is too narrow (###) or hidden.
+- Setup and Refresh sources work when the workbook structure is protected.
+- Dimensions typed as text, such as 600.5 or 600,5, are read the same on every Windows language.
+
+Save your work, close Excel, and run **Excel2PPT-Setup.exe** to update. Your setup tables and settings are kept.
+
+## 1.0.2
 
 Easier rows in PPT Setup, and a fix for **Add selection**.
 
