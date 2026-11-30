@@ -1,4 +1,4 @@
-# Excel2PPT Add-in 1.0.3
+# Excel2PPT Add-in 1.0.4
 
 Export Excel ranges, tables and charts to PowerPoint from a dedicated Excel ribbon. Your export setup stays in your workbook, which can remain an ordinary `.xlsx` file.
 
